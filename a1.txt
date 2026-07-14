@@ -1,2 +1,6 @@
 a1 text
+<<<<<<< HEAD
 modify change
+=======
+modify
+>>>>>>> second
